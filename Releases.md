@@ -1,0 +1,15 @@
+# Releases
+
+- **v0.3.1** (2026-12-18) — docs only: cross-links to the companion
+  Hooks skill and the wider ecosystem, `llms.txt` added.
+- **v0.3.0** (2026-11-30) — IOU reward claims, a known-asset
+  registry (EURGH verified live), price-oracle reads, and the
+  PWALoader publish flow.
+- **v0.2.0** (2026-11-30) — the rename: xahau-muse-skill became
+  xahau-agent-skill. Same skill, clearer name — it was never only
+  for Muse.
+- **v0.1.0** (2026-09-25) — first release. Mainnet-verified the same
+  day: a 0.1 XAH Payment proposed by an agent and signed by phone
+  tap in Xaman.
+
+Full notes: https://github.com/terramike/xahau-agent-skill/releases
