@@ -1,5 +1,9 @@
 # Releases
 
+- **v0.3.3** (2026-12-19) — the agent-surface pack: a behavioral
+  eval pack (14 scored safety cases), `llms-full.txt`, the
+  `skill.json` manifest, `SECURITY.md`, and a changelog. Docs and
+  metadata only; suite 282/282.
 - **v0.3.2** (2026-12-19) — One Xahau via MCP: the `ONEXAH.md`
   guide (47-tool catalog, liquidation economics, the watch and
   pre-arm patterns, agent safety rules), a companion section in
