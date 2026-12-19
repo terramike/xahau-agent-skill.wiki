@@ -1,4 +1,7 @@
 - [[Home]]
 - [[Quickstart]]
 - [[About the Skill]]
+- [[One Xahau MCP]]
+- [[Liquidations]]
+- [[The Liquidation Watch]]
 - [[Releases]]

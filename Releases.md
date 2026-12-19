@@ -1,5 +1,10 @@
 # Releases
 
+- **v0.3.2** (2026-12-19) — One Xahau via MCP: the `ONEXAH.md`
+  guide (47-tool catalog, liquidation economics, the watch and
+  pre-arm patterns, agent safety rules), a companion section in
+  SKILL.md, and three new wiki pages. Docs only; the suite stays
+  282/282.
 - **v0.3.1** (2026-12-18) — docs only: cross-links to the companion
   Hooks skill and the wider ecosystem, `llms.txt` added.
 - **v0.3.0** (2026-11-30) — IOU reward claims, a known-asset

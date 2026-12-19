@@ -13,6 +13,12 @@ seeds and never signs — the tap is the security boundary.
 
 - [[Quickstart]] — install, credentials, first reads, first proposal
 - [[About the Skill]] — what it does, how proposing works, safety
+- [[One Xahau MCP]] — the DeFi companion: One Xahau's MCP server,
+  its 47 tools, and how an agent connects
+- [[Liquidations]] — how liquidation money moves on One Xahau, and
+  who can earn it
+- [[The Liquidation Watch]] — the standing watch pattern and the
+  pre-arm cage, ready to steal
 - [[Releases]] — version history
 
 ## The family
