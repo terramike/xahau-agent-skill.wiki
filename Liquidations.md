@@ -26,14 +26,23 @@ underwater position:
 
 | Role | Cut |
 |---|---|
-| The liquidator | **5.0% of the position's margin** |
+| The liquidator | **Up to 5.0% of the position's margin** — the ceiling, not a promise |
 | The LP pool + DAO | The rest |
+
+**What it actually pays (receipts, 2026-12-22):** in the reference
+deployment's first five signed liquidations, three paid exactly 5%
+of margin and two paid nothing, all five validating tesSUCCESS.
+The board's estimated reward is not a reliable guide either — it
+understated one payout by more than 3× and read 0 on two positions
+that paid in full. Rank targets by **margin**: 5% of margin is the
+most a liquidation can pay, and a zero estimate can hide a full
+payout.
 
 Three ways money is made from liquidations:
 
 1. **Be the liquidator (active).** Watch the board, draft the
    liquidation the moment a position crosses its floor, get the
-   human tap, earn the 5%. First valid call wins — a speed game.
+   human tap, earn up to the 5%. First valid call wins — a speed game.
 2. **Be the pool (passive).** PLP holders absorb the remainder of
    every liquidated margin, plus the 1% per-side trading fees, plus
    funding from the crowded side. Deposit/withdraw fees 0.30%,
@@ -53,7 +62,9 @@ pool state, not a constant — read it live from
 
 `onexah_liquidatable_positions` returns both lists pool-wide —
 lending positions under 1.0 health and perps positions under
-maintenance — with the estimated liquidator reward for each.
+maintenance — with each position's margin and the tool's estimated
+liquidator reward. Trust the margin, not the estimate (see the
+receipts above).
 `onexah_liquidate` drafts the call (`product` + `target`; lending
 adds `asset`; perps adds `targetPid` + `pairId`).
 
@@ -68,7 +79,7 @@ competition, an agent-native door — not income.
 ## If it's your position
 
 Your positions are on the same public board as everyone else's.
-Anyone can see your liquidation price; anyone can take the 5% if you
+Anyone can see your liquidation price; anyone can take the cut if you
 cross the line. Keep a buffer you can sleep on — and if you run an
 agent watch, make sure it *warns* you about your own wallet instead
 of drafting against it (see [[The Liquidation Watch]]).
